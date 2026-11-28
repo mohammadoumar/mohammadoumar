@@ -4,7 +4,7 @@ I'm **Umer** — I work with AI models and systems. I am currently working as an
 
 ## 🧑‍💻 About Me
 
-I am a **Post-Doctoral Researcher / Ingénieur de Recherche** specializing in **Large Language Models (LLMs), Natural Language Processing (NLP), and Multimodal AI**. 🧠
+I worked as a **Post-Doctoral Researcher** at La Rochelle Universite focusing on using **Multimodal AIfor Accessibility**. 🧠
 
 I hold a **Ph.D. in Computer Science** focused on NLP and transformer-based architectures, with over **five years of experience** developing, fine-tuning, evaluating, and deploying AI systems using **Python** and **PyTorch**. 🔬
 
@@ -17,8 +17,6 @@ My expertise spans:
 - 🚀 **Large-scale model inference**
 - 🏗️ **End-to-end ML pipelines & AI services**
 - 🖥️ **High-Performance Computing (HPC)**
-
-I build **AI and ML pipelines** using technologies such as Hugging Face, Unsloth, LLaMA-Factory, vLLM, FastAPI, Docker, MLflow, and SLURM/HPC infrastructures. 🚀
 
 ## 🛠️ Skills & Tools
 
@@ -42,11 +40,12 @@ TransformerLens · Captum · Model Evaluation · Interpretability · Activation 
 
 ```NumPy``` · ```Pandas``` · ```SQL``` · ```Matplotlib``` · ```Scikit-learn```
 
-
 <!--
 **mohammadoumar/mohammadoumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+
+I build **AI and ML pipelines** using technologies such as Hugging Face, Unsloth, LLaMA-Factory, vLLM, FastAPI, Docker, MLflow, and SLURM/HPC infrastructures. 🚀
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
