@@ -1,6 +1,6 @@
 # Hi! 👋
 
-I'm **Umer** — I work with computers, work with models and build AI systems. 🤖💻
+I'm **Umer** — I work with computers, work with AI models and systems. 🤖💻
 
 ## 🧑‍💻 About Me
 
@@ -18,7 +18,7 @@ My expertise spans:
 - 🏗️ **End-to-end ML pipelines & AI services**
 - 🖥️ **High-Performance Computing (HPC)**
 
-I build **AI systems and ML pipelines** using technologies such as Hugging Face, Unsloth, LLaMA-Factory, vLLM, FastAPI, Docker, MLflow, and SLURM/HPC infrastructures. 🚀
+I build **AI and ML pipelines** using technologies such as Hugging Face, Unsloth, LLaMA-Factory, vLLM, FastAPI, Docker, MLflow, and SLURM/HPC infrastructures. 🚀
 
 ## 🛠️ Skills & Tools
 
