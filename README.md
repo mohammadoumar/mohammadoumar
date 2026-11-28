@@ -43,8 +43,6 @@ TransformerLens · Captum · Model Evaluation · Interpretability · Activation 
 ```NumPy``` · ```Pandas``` · ```SQL``` · ```Matplotlib``` · ```Scikit-learn```
 
 
-### 💡 Always learning. Always building. Always experimenting. 🚀
-
 <!--
 **mohammadoumar/mohammadoumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
