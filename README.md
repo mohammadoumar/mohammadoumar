@@ -1,6 +1,6 @@
 # Hi! 👋
 
-I'm **Umer** — I work with computers, work with AI models and systems. 🤖💻
+I'm **Umer** — I work with AI models and systems. I am currently working as an AI Researcher at École centrale d'électronique (ECE), Paris. I specialize in building **AI, NLP and ML pipelines**.
 
 ## 🧑‍💻 About Me
 
