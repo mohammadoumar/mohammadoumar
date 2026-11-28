@@ -4,7 +4,7 @@ I'm **Umer** — I work with AI models and systems. I am currently working as an
 
 ## 🧑‍💻 About Me
 
-I worked as a **Post-Doctoral Researcher** at La Rochelle Universite focusing on using **Multimodal AIfor Accessibility**. 🧠
+I worked as a **Post-Doctoral Researcher** at La Rochelle Universite focusing on using **Multimodal AI for Accessibility**. 🧠
 
 I hold a **Ph.D. in Computer Science** focused on NLP and transformer-based architectures, with over **five years of experience** developing, fine-tuning, evaluating, and deploying AI systems using **Python** and **PyTorch**. 🔬
 
